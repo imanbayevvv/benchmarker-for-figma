@@ -1,0 +1,7 @@
+node_modules/
+dist/
+.env
+*.log
+.mobbin-auth.json
+.scrn-auth.json
+server/config.json

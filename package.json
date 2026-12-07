@@ -1,0 +1,17 @@
+{
+  "name": "benchmarker",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "shared",
+    "server",
+    "plugin"
+  ],
+  "scripts": {
+    "dev": "node scripts/run-parallel.mjs \"npm run dev -w server\" \"npm run dev -w plugin\"",
+    "build": "npm run build --workspaces"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

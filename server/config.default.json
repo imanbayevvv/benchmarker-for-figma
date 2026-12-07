@@ -1,0 +1,83 @@
+{
+  "outputLanguage": "en",
+  "model": "claude-sonnet-5-5",
+  "effort": "medium",
+  "sources": {
+    "scrn": false
+  },
+  "taskCard": {
+    "enabled": false,
+    "componentName": "Task card",
+    "textPath": [],
+    "textHeading": null,
+    "titlePath": [],
+    "skipLinesContaining": []
+  },
+  "fonts": {
+    "heading": "Inter",
+    "text": "Inter"
+  },
+  "summaryScreens": 60,
+  "limits": {
+    "flowsPerProduct": 5,
+    "flowScreens": 10,
+    "mobbinQueries": 6,
+    "mobbinPages": 3,
+    "scrnFlowTags": 3,
+    "scrnTagPages": 2,
+    "scrnWords": 6,
+    "scrnWordPages": 3,
+    "scrnProducts": 24,
+    "scrnFlowsToOpen": 48,
+    "scrnFallbackApps": 30,
+    "scrnScreensPerApp": 3,
+    "scrnParallelRequests": 3,
+    "downloadsAtOnce": 8
+  },
+  "tiersFile": null,
+  "tiers": {
+    "domains": {
+      "business_banking": {
+        "label": "Business banking and finance: accounts, payments, invoicing, payroll, expenses",
+        "main": [["Revolut Business"], ["Mercury"], ["Wise Business"], ["Qonto"]],
+        "important": [["Airwallex"], ["Brex"], ["Ramp"], ["Square"], ["Stripe", "Stripe Dashboard"]]
+      },
+      "retail_banking": {
+        "label": "Personal banking: cards, transfers, payments, savings, loans",
+        "main": [["Revolut"], ["Monzo"], ["Chime"]],
+        "important": [["Wise"], ["N26"], ["Cash App"], ["Starling Bank", "Starling"], ["Nubank"]]
+      },
+      "investing": {
+        "label": "Investing, brokerage, crypto",
+        "main": [["Robinhood"], ["Revolut"], ["Coinbase"]],
+        "important": [["Trading 212"], ["eToro"], ["Webull"], ["Public"], ["Binance"]]
+      },
+      "maps_navigation": {
+        "label": "Maps, navigation, place search, public transport",
+        "main": [["Google Maps"], ["Apple Maps"]],
+        "important": [["Citymapper"], ["Waze"], ["Organic Maps"], ["Komoot"]]
+      },
+      "food_delivery": {
+        "label": "Food and grocery delivery",
+        "main": [["Uber Eats"], ["DoorDash"], ["Wolt"], ["Glovo"]],
+        "important": [["Deliveroo"], ["Instacart"], ["Grubhub"]]
+      },
+      "ecommerce": {
+        "label": "Online stores and marketplaces: catalog, product page, cart, checkout",
+        "main": [["Amazon"], ["eBay"], ["Etsy"]],
+        "important": [["AliExpress"], ["Shein"], ["Temu"], ["Zara"], ["Zalando"]]
+      },
+      "mobility": {
+        "label": "Ride-hailing, car sharing, scooters, trips",
+        "main": [["Uber"], ["Bolt"], ["Lyft"]],
+        "important": [["Grab"], ["inDrive", "inDriver"], ["Lime"], ["BlaBlaCar"]]
+      },
+      "travel": {
+        "label": "Travel: flights, hotels, home rentals",
+        "main": [["Airbnb"], ["Booking.com", "Booking"], ["Expedia"]],
+        "important": [["Skyscanner"], ["Hopper"], ["Trip.com"], ["Kayak"]]
+      }
+    },
+    "regions": []
+  }
+}

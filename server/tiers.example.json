@@ -1,0 +1,185 @@
+{
+  "_note": "author's setup (CIS fintech focus)",
+  "domains": {
+    "business_banking": {
+      "label": "Банк и финансы для бизнеса (МСБ): счета, платежи, бухгалтерия, зарплаты, расходы",
+      "main": [
+        ["Revolut Business"],
+        ["Mercury"],
+        ["Wise Business"],
+        ["Qonto"],
+        ["Точка", "Tochka", "Точка Банк", "Tochka Bank"],
+        ["Т-Бизнес", "T-Business", "Т-Банк Бизнес", "Тинькофф Бизнес", "Tinkoff Business"],
+        ["Альфа-Бизнес", "Alfa-Business", "Альфа Бизнес", "Alfa Business"]
+      ],
+      "important": [
+        ["Airwallex"],
+        ["Brex"],
+        ["Ramp"],
+        ["Square"],
+        ["Stripe", "Stripe Dashboard"],
+        ["Сбер Бизнес", "SberBusiness", "Sber Business", "СберБизнес"],
+        ["Kaspi Business", "Kaspi Pay"],
+        ["Halyk Business", "Onlinebank by Halyk", "Halyk Onlinebank"],
+        ["Jusan Business"],
+        ["Freedom Business"]
+      ]
+    },
+    "retail_banking": {
+      "label": "Банк для физлиц: карты, переводы, платежи, вклады, кредиты",
+      "main": [
+        ["Revolut"],
+        ["Monzo"],
+        ["Kaspi.kz", "Kaspi"],
+        ["Т-Банк", "T-Bank", "Тинькофф", "Tinkoff"],
+        ["Альфа-Банк", "Alfa-Bank", "Альфа Банк", "Alfa Bank"]
+      ],
+      "important": [
+        ["Wise"],
+        ["N26"],
+        ["Cash App"],
+        ["Chime"],
+        ["Сбербанк Онлайн", "СберБанк Онлайн", "SberBank Online", "Сбер", "Sber", "SberBank"],
+        ["Halyk Homebank", "Homebank", "Halyk", "Halyk Kazakhstan"],
+        ["Freedom Bank", "Freedom"],
+        ["Jusan", "Jusan Bank"]
+      ]
+    },
+    "investing": {
+      "label": "Инвестиции, брокер, крипта",
+      "main": [
+        ["Robinhood"],
+        ["Т-Инвестиции", "T-Investments", "Тинькофф Инвестиции", "Tinkoff Investments"],
+        ["Revolut"],
+        ["Coinbase"]
+      ],
+      "important": [
+        ["Trading 212"],
+        ["eToro"],
+        ["Webull"],
+        ["Public"],
+        ["Freedom Broker", "Freedom24", "Tradernet"],
+        ["БКС Мир инвестиций", "BCS"],
+        ["Binance"]
+      ]
+    },
+    "maps_navigation": {
+      "label": "Карты, навигация, поиск мест, общественный транспорт",
+      "main": [
+        ["Google Maps"],
+        ["Apple Maps"],
+        ["2ГИС", "2GIS"],
+        ["Яндекс Карты", "Yandex Maps"]
+      ],
+      "important": [
+        ["Citymapper"],
+        ["Waze"],
+        ["Organic Maps"],
+        ["Komoot"],
+        ["Яндекс Навигатор", "Yandex Navigator"]
+      ]
+    },
+    "food_delivery": {
+      "label": "Доставка еды и продуктов",
+      "main": [
+        ["Uber Eats"],
+        ["DoorDash"],
+        ["Wolt"],
+        ["Glovo"],
+        ["Яндекс Еда", "Yandex Eats"]
+      ],
+      "important": [
+        ["Deliveroo"],
+        ["Instacart"],
+        ["Самокат", "Samokat"],
+        ["Купер", "Kuper", "СберМаркет", "SberMarket"],
+        ["Яндекс Лавка", "Yandex Lavka"],
+        ["Chocofood", "Choco"]
+      ]
+    },
+    "ecommerce": {
+      "label": "Интернет-магазины и маркетплейсы: каталог, карточка товара, корзина, оформление заказа",
+      "main": [
+        ["Amazon"],
+        ["Ozon"],
+        ["Wildberries"],
+        ["Kaspi Магазин", "Kaspi Shop"]
+      ],
+      "important": [
+        ["AliExpress"],
+        ["Etsy"],
+        ["Shein"],
+        ["Temu"],
+        ["Lamoda"],
+        ["Zara"],
+        ["Яндекс Маркет", "Yandex Market"]
+      ]
+    },
+    "mobility": {
+      "label": "Такси, каршеринг, самокаты, поездки",
+      "main": [
+        ["Uber"],
+        ["Яндекс Go", "Yandex Go"],
+        ["Bolt"],
+        ["Lyft"]
+      ],
+      "important": [
+        ["Grab"],
+        ["inDrive", "inDriver"],
+        ["Lime"],
+        ["BlaBlaCar"]
+      ]
+    },
+    "travel": {
+      "label": "Путешествия: билеты, отели, аренда жилья",
+      "main": [
+        ["Airbnb"],
+        ["Booking.com", "Booking"],
+        ["Aviasales", "Авиасейлс"]
+      ],
+      "important": [
+        ["Skyscanner"],
+        ["Hopper"],
+        ["Expedia"],
+        ["Trip.com"],
+        ["Островок", "Ostrovok"],
+        ["Туту", "Tutu"]
+      ]
+    }
+  },
+  "regions": [
+    {
+      "name": "Russia",
+      "apps": [
+        ["Т-Банк", "T-Bank", "Т-Банк (Город)", "T-Bank (City)", "Тинькофф", "Tinkoff"],
+        ["СберБанк Онлайн", "SberBank Online", "Сбербанк Онлайн", "Сбер", "Sber"],
+        ["Альфа-Банк", "Alfa-Bank"],
+        ["ВТБ", "VTB"],
+        ["Газпромбанк", "Gazprombank"],
+        ["Ozon Банк", "Ozon Bank"],
+        ["WB Банк", "WB Bank"],
+        ["ПСБ", "PSB"],
+        ["МКБ", "MKB"],
+        ["Халва — Совкомбанк", "Halva — Sovcombank", "Совкомбанк", "Sovcombank"],
+        ["Банк ДОМ.РФ", "DOM.RF Bank"],
+        ["РСХБ", "RSHB"],
+        ["Уралсиб Онлайн", "Uralsib Online"],
+        ["МТС Деньги", "MTS Dengi", "MTS Money"],
+        ["ОТП Банк", "OTP Bank"]
+      ]
+    },
+    {
+      "name": "Kazakhstan",
+      "apps": [
+        ["Kaspi", "Kaspi.kz"],
+        ["Halyk Kazakhstan", "Halyk", "Halyk Homebank", "Homebank"],
+        ["Home Credit Bank"],
+        ["Bereke"],
+        ["ForteApp", "Forte"],
+        ["Alatau City Bank"],
+        ["Freedom", "Freedom Bank"],
+        ["Jusan", "Jusan Bank"]
+      ]
+    }
+  ]
+}
